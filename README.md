@@ -1,16 +1,52 @@
-## Hi there 👋
+# 👨‍💻 Supratick Seth
 
-<!--
-**SupratickSeth/SupratickSeth** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### `Aspiring Developer | C Programmer | Tech Enthusiast`
 
-Here are some ideas to get you started:
+> "Code. Learn. Build. Repeat."
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🧑‍💻 About Me
+
+- 🎓 BCA Student
+- 🌱 Currently learning C Programming
+- 💻 Interested in Software Development & Technology
+- 🚀 Building projects and improving my coding skills
+- 🎯 Future Software Developer
+
+---
+
+### ⚡ Tech Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=c,git,github,vscode" />
+</p>
+
+---
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=SupratickSeth&show_icons=true&theme=github_dark&hide_border=true" width="49%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SupratickSeth&theme=github-dark-blue&hide_border=true" width="49%" />
+</p>
+
+### 💻 Most Used Languages
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SupratickSeth&layout=compact&theme=github_dark&hide_border=true" />
+</p>
+
+---
+
+### 🐍 Contribution Activity
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SupratickSeth/SupratickSeth/output/github-contribution-grid-snake-dark.svg" />
+</p>
+
+---
+
+<p align="center">
+  <i>Building today. Improving tomorrow.</i>
+</p>
