@@ -1,12 +1,10 @@
 <div align="center">
 
-# `> Hello, World!` :wave:
+# 👋 Hey, I'm Supratick Seth!
 
-### I'm Supratick Seth
+### 💻 Aspiring Software Developer | C Programmer | Tech Enthusiast
 
-**C Programmer | Aspiring Software Developer | Tech Enthusiast**
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00F7FF&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub!;Learning+and+Building+Every+Day;Turning+Ideas+into+Code;Keep+Coding.+Keep+Growing." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00F7FF&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub!;Learning+and+Building+Every+Day;Exploring+the+World+of+Code;Keep+Coding.+Keep+Growing." />
 
 [![GitHub](https://img.shields.io/badge/GitHub-SupratickSeth-181717?style=for-the-badge&logo=github)](https://github.com/SupratickSeth)
 
@@ -14,45 +12,28 @@
 
 ---
 
-## `$ whoami`
+## 🧑‍💻 About Me
 
-```c
-#include <stdio.h>
-
-int main() {
-    char name[] = "Supratick Seth";
-    char role[] = "Aspiring Software Developer";
-    char language[] = "C";
-
-    printf("Name: %s\n", name);
-    printf("Role: %s\n", role);
-    printf("Learning: %s\n", language);
-    printf("Status: Always Learning");
-
-    return 0;
-}
-```
-
-- :computer: Exploring the world of programming.
-- :seedling: Currently working with **C Programming**.
-- :wrench: Familiar with Git and GitHub.
-- :desktop: Using Visual Studio Code as my primary editor.
-- :dart: Focused on improving problem-solving and development skills.
-- :zap: Believe in learning by building.
+- 👨‍💻 Passionate about programming and technology.
+- 🌱 Currently learning and improving my C programming skills.
+- 🔧 Familiar with Git and GitHub.
+- 🖥️ My primary code editor is Visual Studio Code.
+- 🎯 Focused on improving problem-solving skills.
+- 🚀 Always curious to explore new technologies.
 
 ---
 
-## `$ tech_stack`
+## 🛠️ Languages & Tools
 
-### Languages & Tools
+<div align="center">
 
-<p align="left">
 <img src="https://skillicons.dev/icons?i=c,git,github,vscode" />
-</p>
+
+</div>
 
 ---
 
-## `$ github_stats`
+## 📊 GitHub Statistics
 
 <div align="center">
 
@@ -66,37 +47,31 @@ int main() {
 
 ---
 
-## `$ contribution_graph`
+## 📈 Contribution Activity
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=SupratickSeth&theme=tokyo-night&hide_border=true)](https://github.com/SupratickSeth)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SupratickSeth&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
 </div>
 
 ---
 
-## `$ developer_mindset`
+## 💡 Developer Mindset
 
-```bash
-while (alive) {
-    eat();
-    sleep();
-    code();
-    learn();
-    repeat();
-}
-```
+<div align="center">
 
-> "First, solve the problem. Then, write the code."
+*“Every expert was once a beginner. Keep learning, keep building.”*
+
+🚀 Learn • Code • Debug • Improve • Repeat
+
+</div>
 
 ---
 
 <div align="center">
 
-### Thanks for visiting my profile! :blue_heart:
-
-**Keep Exploring. Keep Experimenting. Keep Coding.**
+### Thanks for visiting my profile! 💙
 
 ![Profile Views](https://komarev.com/ghpvc/?username=SupratickSeth&label=PROFILE+VIEWS&color=00d9ff&style=flat-square)
 
