@@ -1,59 +1,103 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:003B00&height=200&section=header&text=YOUR%20NAME&fontColor=00FF41&fontSize=55&animation=fadeIn" width="100%" />
+# `> Hello, World!` :wave:
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&width=600&lines=Hello%2C+World!+%F0%9F%91%8B;I+am+a+Classic+Coder;Learning+C+Programming;Eat+%E2%86%92+Code+%E2%86%92+Debug+%E2%86%92+Repeat" alt="Typing effect" />
+### I'm Supratick Seth
+
+**C Programmer | Aspiring Software Developer | Tech Enthusiast**
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00F7FF&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub!;Learning+and+Building+Every+Day;Turning+Ideas+into+Code;Keep+Coding.+Keep+Growing." alt="Typing SVG" />
+
+[![GitHub](https://img.shields.io/badge/GitHub-SupratickSeth-181717?style=for-the-badge&logo=github)](https://github.com/SupratickSeth)
 
 </div>
 
 ---
 
-### `> whoami`
+## `$ whoami`
 
 ```c
 #include <stdio.h>
 
-int main(void) {
-    char *name     = "YOUR NAME";
-    char *role     = "Student & Coder";
-    char *learning = "C Programming";
-    char *motto    = "Keep it simple. Keep coding.";
+int main() {
+    char name[] = "Supratick Seth";
+    char role[] = "Aspiring Software Developer";
+    char language[] = "C";
 
-    printf("Name     : %s\n", name);
-    printf("Role     : %s\n", role);
-    printf("Learning : %s\n", learning);
-    printf("Motto    : %s\n", motto);
+    printf("Name: %s\n", name);
+    printf("Role: %s\n", role);
+    printf("Learning: %s\n", language);
+    printf("Status: Always Learning");
+
     return 0;
 }
 ```
 
+- :computer: Exploring the world of programming.
+- :seedling: Currently working with **C Programming**.
+- :wrench: Familiar with Git and GitHub.
+- :desktop: Using Visual Studio Code as my primary editor.
+- :dart: Focused on improving problem-solving and development skills.
+- :zap: Believe in learning by building.
+
 ---
 
-### `> ls ./skills`
+## `$ tech_stack`
+
+### Languages & Tools
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=c,git,github,vscode" />
+</p>
+
+---
+
+## `$ github_stats`
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=c,git,github,vscode,linux&theme=dark" alt="Skills" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SupratickSeth&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SupratickSeth&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=SupratickSeth&theme=tokyonight&hide_border=true" />
+
 </div>
 
 ---
 
-### `> cat stats.log`
+## `$ contribution_graph`
 
 <div align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=chartreuse-dark&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=chartreuse-dark&hide_border=true" alt="Top languages" />
-<br/>
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=chartreuse-dark&hide_border=true" alt="GitHub streak" />
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=SupratickSeth&theme=tokyo-night&hide_border=true)](https://github.com/SupratickSeth)
+
 </div>
+
+---
+
+## `$ developer_mindset`
+
+```bash
+while (alive) {
+    eat();
+    sleep();
+    code();
+    learn();
+    repeat();
+}
+```
+
+> "First, solve the problem. Then, write the code."
 
 ---
 
 <div align="center">
 
-`while (alive) { eat(); code(); sleep(); }`
+### Thanks for visiting my profile! :blue_heart:
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=00aa00&style=flat-square&label=Profile+Views" alt="Profile views" />
+**Keep Exploring. Keep Experimenting. Keep Coding.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:003B00,100:000000&height=100&section=footer" width="100%" />
+![Profile Views](https://komarev.com/ghpvc/?username=SupratickSeth&label=PROFILE+VIEWS&color=00d9ff&style=flat-square)
 
 </div>
