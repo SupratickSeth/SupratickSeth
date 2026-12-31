@@ -50,10 +50,10 @@ Motto    : Keep it simple. Keep coding.
 ### `>` ɢɪᴛʜᴜʙ ꜱᴛᴀᴛꜱ
 
 <div align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=chartreuse-dark&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=chartreuse-dark&hide_border=true" alt="Top languages" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SupratickSeth&theme=github_dark" alt="GitHub stats" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SupratickSeth&theme=github_dark" alt="Top languages" />
 <br/>
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=chartreuse-dark&hide_border=true" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=SupratickSeth&theme=chartreuse-dark&hide_border=true" alt="GitHub streak" />
 </div>
 
 ---
@@ -62,7 +62,7 @@ Motto    : Keep it simple. Keep coding.
 
 `while (alive) { eat(); code(); sleep(); }`
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=00aa00&style=flat-square&label=Profile+Views" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=SupratickSeth&color=00aa00&style=flat-square&label=Profile+Views" alt="Profile views" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:003B00,100:000000&height=100&section=footer&animation=twinkling" width="100%" />
 
