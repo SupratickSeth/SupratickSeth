@@ -2,7 +2,7 @@
 
 # 👋 Hey, I'm Supratick Seth!
 
-### 💻 Aspiring Software Developer | C Programmer | Tech Enthusiast
+### 💻 Aspiring Software Developer | Tech Enthusiast
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00F7FF&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub!;Learning+and+Building+Every+Day;Exploring+the+World+of+Code;Keep+Coding.+Keep+Growing." />
 
