@@ -1,69 +1,59 @@
-# 👨‍💻 Supratick Seth
+<div align="center">
 
-### `Aspiring Developer | C Programmer | Tech Enthusiast`
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:003B00&height=200&section=header&text=YOUR%20NAME&fontColor=00FF41&fontSize=55&animation=fadeIn" width="100%" />
 
-> Code. Learn. Build. Repeat.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&width=600&lines=Hello%2C+World!+%F0%9F%91%8B;I+am+a+Classic+Coder;Learning+C+Programming;Eat+%E2%86%92+Code+%E2%86%92+Debug+%E2%86%92+Repeat" alt="Typing effect" />
 
----
-
-### 🧑‍💻 About Me
-
-- 🎓 BCA Student
-- 🌱 Currently learning C Programming
-- 💻 Interested in Software Development
-- 🚀 Building projects and learning new technologies
-- 🎯 Working towards becoming a Software Developer
+</div>
 
 ---
 
-### ⚡ Tech Stack
+### `> whoami`
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=c,git,github,vscode](https://skillicons.dev/icons?i=c,git,github,vscode)" />
-\</p>
+```c
+#include <stdio.h>
 
----
+int main(void) {
+    char *name     = "YOUR NAME";
+    char *role     = "Student & Coder";
+    char *learning = "C Programming";
+    char *motto    = "Keep it simple. Keep coding.";
 
-### 📊 GitHub Statistics
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=SupratickSeth&show_icons=true&theme=github_dark&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=SupratickSeth\&show_icons=true\&theme=github_dark\&hide_border=true\&count_private=true)" width="49%" /> \</p>
-
----
-
-### 💻 Most Used Languages
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SupratickSeth&layout=compact&theme=github_dark&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=SupratickSeth\&layout=compact\&theme=github_dark\&hide_border=true\&langs_count=8)" width="49%" />
-\</p>
-
----
-
-### 🔥 Contribution Streak
-
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com/?user=SupratickSeth&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com/?user=SupratickSeth\&theme=github-dark-blue\&hide_border=true)" width="70%" />
-\</p>
+    printf("Name     : %s\n", name);
+    printf("Role     : %s\n", role);
+    printf("Learning : %s\n", learning);
+    printf("Motto    : %s\n", motto);
+    return 0;
+}
+```
 
 ---
 
-### 📈 Contribution Activity
+### `> ls ./skills`
 
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=SupratickSeth&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=SupratickSeth\&bg_color=0d1117\&color=58a6ff\&line=1f6feb\&point=ffffff\&area=true\&hide_border=true)" width="100%" /> \</p>
-
----
-
-### 🏆 GitHub Trophies
-
-\<p align="center">
-&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=SupratickSeth&theme=darkhub&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=SupratickSeth\&theme=darkhub\&no-frame=true\&row=1\&column=6)" width="100%" />
-\</p>
+<div align="center">
+<img src="https://skillicons.dev/icons?i=c,git,github,vscode,linux&theme=dark" alt="Skills" />
+</div>
 
 ---
 
-\<p align="center">
-&#x20; \<b>Thanks for visiting my profile!\</b>
-\</p>
+### `> cat stats.log`
 
-\<p align="center">
-&#x20; \<i>Building today. Improving tomorrow.\</i>
-\</p>
+<div align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=chartreuse-dark&hide_border=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=chartreuse-dark&hide_border=true" alt="Top languages" />
+<br/>
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=chartreuse-dark&hide_border=true" alt="GitHub streak" />
+</div>
+
+---
+
+<div align="center">
+
+`while (alive) { eat(); code(); sleep(); }`
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=00aa00&style=flat-square&label=Profile+Views" alt="Profile views" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:003B00,100:000000&height=100&section=footer" width="100%" />
+
+</div>
